@@ -1,6 +1,9 @@
 # pacheco-capstoneFinal
 
 After over a month in development, I have finally completed my capstone project for my ITD 210 class.
+# 
+My website features five pages, cards, hamburger menu, and accessibility features.
+# 
 Overall, I'm proud of what I accomplished despite some setbacks.
 My favorite aspect of the website is the overall consistency of each of the five pages, from the colors, shapes, and effects.
 Over the course of this course, I learned the importance of accessibility, such as reduced motion and image alts, and I plane to continue using these features for the foreseeable future.
