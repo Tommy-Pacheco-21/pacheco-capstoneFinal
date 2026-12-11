@@ -12,3 +12,5 @@ This was helpful for me, not only for my grades, but also because I can maintain
 If I had another month to polish my website further, I would've added a newsletter page that showcases mockups of news articles curated by the website owner.
 I ended up scrapping the idea due to time constraints, but I would definitely like to include a newsletter tab for future websites I make.
 Overall, despite some hurdles to overcome, I enjoyed taking this class and seeing myself get better at creating websites, because in the age of vibe-coding, I will always be there to give my websites the human touch.
+
+# Made with HTML (5 pages), CSS, and Javascript.
